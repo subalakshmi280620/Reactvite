@@ -1,0 +1,20 @@
+.hobby-container {
+    width: 300px;
+    margin: 20px auto;
+    padding: 15px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    background: #f8f9fa;
+    font-family: Arial;
+}
+
+.hobby-list {
+    list-style-type: circle;
+    padding-left: 20px;
+}
+
+.hobby-item {
+    padding: 5px 0;
+    font-size: 18px;
+    color: #333;
+}
